@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RS Electrician</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {margin:0;font-family:Arial,sans-serif;background:#fdfdfd;color:#333;}
+    header {position:sticky;top:0;background:#111;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;z-index:1000;}
+    header img.logo {height:50px;}
+    nav a {margin:0 10px;color:#f1c40f;text-decoration:none;font-weight:bold;}
+    nav a:hover {color:#e67e22;}
+    .cta a {margin-left:10px;padding:6px 12px;border-radius:5px;text-decoration:none;font-weight:bold;}
+    .call-btn {background:#27ae60;color:#fff;}
+    .wa-btn {background:#25d366;color:#fff;}
+    #hero {text-align:center;padding:60px 20px;background:#f1c40f;color:#111;}
+    #hero h1 {font-size:36px;}
+    .blink-btn {background:#e74c3c;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;animation:blink 1s infinite;display:inline-block;}
+    @keyframes blink {50%{opacity:0.6;}}
+    section {padding:40px 20px;}
+    section h2 {text-align:center;margin-bottom:20px;}
+    .service {border:1px solid #ccc;margin:15px 0;padding:15px;border-radius:8px;background:#fff;}
+    .service img {width:100%;max-height:250px;object-fit:cover;border-radius:8px;}
+    .service h3 {margin:10px 0;color:#2980b9;}
+    .service .price {font-weight:bold;color:#c0392b;}
+    form {margin-top:10px;display:flex;flex-direction:column;gap:8px;}
+    input,textarea,button {padding:8px;border:1px solid #ccc;border-radius:5px;}
+    button {background:#e74c3c;color:#fff;font-weight:bold;cursor:pointer;}
+    button:hover {background:#c0392b;}
+    footer {background:#111;color:#fff;text-align:center;padding:20px;margin-top:30px;}
+    /* Splash */
+    #splash {position:fixed;top:0;left:0;width:100%;height:100%;background:#f1c40f;display:flex;justify-content:center;align-items:center;font-size:28px;font-weight:bold;color:#111;z-index:9999;animation:fadeOut 1s ease 2.5s forwards;}
+    @keyframes fadeOut {to{opacity:0;visibility:hidden;}}
+    /* Rating Stars */
+    .stars {display:flex;justify-content:center;font-size:30px;cursor:pointer;color:#ccc;}
+    .stars span:hover, .stars span.active {color:gold;}
+  </style>
+</head>
+<body>
+  <!-- Splash -->
+  <div id="splash">✨ Welcome to RS Electrician ✨</div>
+
+  <!-- Header -->
+  <header>
+    <img src="https://i.ibb.co/MxBrn1Kn/logo.png" class="logo" alt="RS Electrician Logo">
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#home-services">Home Services</a>
+      <a href="#commercial">Commercial</a>
+      <a href="#industrial">Industrial</a>
+      <a href="#other">Other</a>
+      <a href="#feedback">Feedback ⭐</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="cta">
+      <a class="call-btn" href="tel:+916389293604">📞 Call</a>
+      <a class="wa-btn" href="https://wa.me/916389293604" target="_blank">💬 WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home">
+    <div id="hero">
+      <h1>Professional Electrical Services</h1>
+      <p>Your trusted partner for Home, Commercial & Industrial solutions.</p>
+      <a href="#home-services" class="blink-btn">⚡ Book a Service</a>
+    </div>
+  </section>
+
+  <!-- Home Services -->
+  <section id="home-services">
+    <h2>🏠 Home Services</h2>
+
+    <div class="service">
+      <h3>Ceiling Fan Installation - ₹300</h3>
+      <img src="https://i.ibb.co/MD3NLH52/57a97645308fc779d9ea7701f81e3cb7.jpg" alt="Ceiling Fan">
+      <p>हम सीलिंग फैन इंस्टॉलेशन की तेज़ और सुरक्षित सेवा प्रदान करते हैं।</p>
+      <form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Booking - Ceiling Fan Installation">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" placeholder="Address & Details"></textarea>
+        <button type="submit">✨ Book Now</button>
+      </form>
+    </div>
+
+    <div class="service">
+      <h3>Tube Light / Bulb Fitting - ₹200</h3>
+      <img src="https://i.ibb.co/gZ2KTy9d/45d49449d6619c3a5a00ef07a3b3745d.jpg" alt="Tube Light">
+      <p>Tube Light और Bulb fitting की सर्विस तेजी और भरोसेमंद तरीके से उपलब्ध।</p>
+      <form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Booking - Tube Light">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" placeholder="Address & Details"></textarea>
+        <button type="submit">✨ Book Now</button>
+      </form>
+    </div>
+
+    <!-- इसी तरह बाकी Home Services यहाँ add होंगे (Switch Board, Geyser, Inverter, Wiring, etc.) -->
+
+  </section>
+
+  <!-- Commercial Services -->
+  <section id="commercial">
+    <h2>🏢 Commercial Services</h2>
+    <div class="service">
+      <h3>Office/Shop Wiring per ft. - ₹18 / ₹15 / ₹12</h3>
+      <img src="https://i.ibb.co/svCLkRDm/ad67c452606f520d69446eaf5fbf6b14.jpg" alt="Office Wiring">
+      <p>Office और Shop wiring metro, tier-2 और town rates के अनुसार।</p>
+      <form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Booking - Office Wiring">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" placeholder="Address & Details"></textarea>
+        <button type="submit">✨ Book Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Industrial Services -->
+  <section id="industrial">
+    <h2>🏭 Industrial Services</h2>
+    <div class="service">
+      <h3>Factory Wiring per ft. - ₹20 / ₹18 / ₹15</h3>
+      <img src="https://i.ibb.co/yFPN46S8/d25c0ed5949dc1435aed0d94fb09ba34.jpg" alt="Factory Wiring">
+      <p>Factory wiring kaam metro, tier-2 aur towns ke hisaab se alag rates par.</p>
+      <form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Booking - Factory Wiring">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" placeholder="Address & Details"></textarea>
+        <button type="submit">✨ Book Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Other Services -->
+  <section id="other">
+    <h2>⚡ Other Services</h2>
+    <div class="service">
+      <h3>Short Circuit Repair - ₹500 / ₹300 / ₹200</h3>
+      <img src="https://i.ibb.co/60TzfDpz/16d4572fd96c66f033b6e1fe6b596744.jpg" alt="Short Circuit">
+      <p>Short circuit ki emergency repairing fast aur safe process ke sath.</p>
+      <form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Booking - Short Circuit Repair">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" placeholder="Address & Details"></textarea>
+        <button type="submit">✨ Book Now</button>
+      </form>
+    </div>
+
+    <p style="color:red;text-align:center;font-weight:bold">
+      ⚠️ Agar location 25 km se door hai to visiting charge alag se lagega
+    </p>
+  </section>
+
+  <!-- Feedback Section -->
+  <section id="feedback">
+    <h2>⭐ Customer Feedback</h2>
+    <p style="text-align:center">Apna review aur rating share karein:</p>
+    <div class="stars">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>📞 Contact Us</h2>
+    <p style="text-align:center">
+      Phone: <a href="tel:+916389293604">+91 6389293604</a><br>
+      WhatsApp: <a href="https://wa.me/916389293604" target="_blank">Chat on WhatsApp</a><br>
+      Email: <a href="mailto:rselectrician9283@gmail.com">rselectrician9283@gmail.com</a>
+    </p>
+    <iframe src="https://maps.google.com/maps?q=Lucknow&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 RS Electrician | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Feedback stars
+    const stars = document.querySelectorAll('.stars span');
+    stars.forEach((star, i) => {
+      star.addEventListener('click', () => {
+        stars.forEach(s => s.classList.remove('active'));
+        for (let j=0; j<=i; j++) stars[j].classList.add('active');
+      });
+    });
+  </script>
+</body>
+  </html>
